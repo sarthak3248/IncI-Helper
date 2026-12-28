@@ -1,0 +1,12 @@
+{
+  "service": "payment-service",
+  "deployment_id": "DEP-1001",
+  "version": "2.4.1",
+  "deployed_at": "2026-12-27T09:55:00Z",
+  "configuration_changes": {
+    "database_pool_size": {
+      "previous": 50,
+      "current": 10
+    }
+  }
+}

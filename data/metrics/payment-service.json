@@ -1,0 +1,12 @@
+{
+  "service": "payment-service",
+  "metrics": {
+    "cpu_utilization_percent": 42,
+    "memory_utilization_percent": 58,
+    "database_pool_utilization_percent": 100,
+    "http_error_rate_percent": 34,
+    "p95_latency_ms": 8500,
+    "active_database_connections": 10,
+    "maximum_database_connections": 10
+  }
+}

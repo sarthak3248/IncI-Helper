@@ -1,0 +1,5 @@
+{"timestamp":"2026-12-28T10:00:00Z","level":"INFO","service":"payment-service","message":"Payment service started"}
+{"timestamp":"2026-12-28T10:05:00Z","level":"INFO","service":"payment-service","message":"Database connection pool initialized","pool_size":10}
+{"timestamp":"2026-12-28T10:15:00Z","level":"WARN","service":"payment-service","message":"Database connection pool utilization above 90%"}
+{"timestamp":"2026-12-28T10:16:00Z","level":"ERROR","service":"payment-service","message":"Database connection acquisition timeout"}
+{"timestamp":"2026-12-28T10:17:00Z","level":"ERROR","service":"payment-service","message":"Payment transaction failed due to database timeout","status_code":500}
